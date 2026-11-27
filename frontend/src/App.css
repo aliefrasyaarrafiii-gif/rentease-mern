@@ -1,0 +1,91 @@
+body {
+  background-color: #0b0f19;
+  color: #f8fafc;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-custom {
+  background-color: #111827;
+  border-bottom: 1px solid #1f2937;
+  padding: 1rem 2rem;
+}
+
+.brand-title {
+  color: #818cf8 !important;
+  font-weight: 700;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.card-dark {
+  background-color: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  color: #f8fafc;
+}
+
+.form-control-dark,
+.form-select-dark {
+  background-color: #1f2937 !important;
+  border: 1px solid #374151 !important;
+  color: #f8fafc !important;
+}
+
+.form-control-dark::placeholder {
+  color: #9ca3af;
+}
+
+.btn-purple {
+  background-color: #6366f1;
+  border: none;
+  color: white;
+  font-weight: 500;
+}
+
+.btn-purple:hover {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(11, 15, 25, 0.7), rgba(11, 15, 25, 0.85)),
+    url("https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  padding: 110px 20px;
+  text-align: center;
+}
+
+.table-dark-custom {
+  background-color: #111827;
+  color: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table-dark-custom thead {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.table-dark-custom td,
+.table-dark-custom th {
+  border-color: #1f2937;
+  vertical-align: middle;
+  padding: 14px;
+}
+
+.nav-tabs .nav-link {
+  color: #9ca3af;
+  border: none;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-tabs .nav-link.active {
+  background-color: transparent !important;
+  color: #818cf8 !important;
+  border-bottom: 2px solid #818cf8 !important;
+  font-weight: 600;
+}
